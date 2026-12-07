@@ -1,0 +1,54 @@
+{
+  "name": "gwhatsapp",
+  "version": "1.0.0",
+  "description": "Unofficial desktop WhatsApp client (Electron + Baileys)",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.1.1",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  },
+  "allowScripts": {
+    "electron@45.6.1": true
+  },
+  "productName": "GWhatsApp",
+  "build": {
+    "appId": "com.gwhatsapp.client",
+    "productName": "GWhatsApp",
+    "files": [
+      "main.js",
+      "preload.cjs",
+      "public/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signAndEditExecutable": false,
+      "icon": "build/icon.ico"
+    },
+    "directories": {
+      "output": "dist"
+    }
+  }
+}

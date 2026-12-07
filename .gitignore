@@ -1,0 +1,9 @@
+node_modules/
+dist/
+auth/
+auth_backup_*/
+cache.json
+settings.json
+accounts.json
+wallpaper.jpg
+*.log
